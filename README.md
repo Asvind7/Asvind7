@@ -1,383 +1,465 @@
-\<!-- ═══════════════════════════════════════════════════════════════ -->
+<div align="center">
 
-\<!--                     ASVIND V.A — README                       -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,55:111827,100:00F7FF&height=240&section=header&text=ASVIND%20V.A&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Creative%20Technologist%20%C2%B7%203D%20Artist%20%C2%B7%20Motion%20Designer%20%C2%B7%20Developer&descAlignY=58&descSize=16&descColor=A1A1AA&animation=fadeIn" width="100%"/>
 
-\<!-- ═══════════════════════════════════════════════════════════════ -->
+<br>
 
-\<div align="center">
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2800&pause=900&color=00F7FF&center=true&vCenter=true&width=650&lines=3D+%2B+Motion+%2B+Code;Creative+Technology;Building+Visual+Experiences;Interactive+Web;Exploring+AI;Learning+Through+Experimentation" alt="Typing introduction"/>
+</a>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:111827,100:00F7FF&height=260&section=header&text=ASVIND%20V.A&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Creative%20Technologist%20%E2%80%A2%203D%20Artist%20%E2%80%A2%20Motion%20Designer&descAlignY=62&descSize=18&descColor=00F7FF](https://capsule-render.vercel.app/api?type=waving\&color=0:050505,50:111827,100:00F7FF\&height=260\&section=header\&text=ASVIND%20V.A\&fontSize=64\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=Creative%20Technologist%20%E2%80%A2%203D%20Artist%20%E2%80%A2%20Motion%20Designer\&descAlignY=62\&descSize=18\&descColor=00F7FF)" />
+<br><br>
 
-# `ASVIND V.A`
+<a href="https://github.com/Asvind7">
+  <img src="https://img.shields.io/badge/GitHub-050505?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
+</a>
+&nbsp;
+<a href="https://www.instagram.com/asvind.visuals/">
+  <img src="https://img.shields.io/badge/Instagram-050505?style=for-the-badge&logo=instagram&logoColor=00F7FF" alt="Instagram"/>
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/asvind-v-a-130076377/">
+  <img src="https://img.shields.io/badge/LinkedIn-050505?style=for-the-badge&logo=linkedin&logoColor=00F7FF" alt="LinkedIn"/>
+</a>
+&nbsp;
+<a href="https://asvind-portfolio-3d-sand.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-00F7FF?style=for-the-badge&logo=vercel&logoColor=050505" alt="Portfolio"/>
+</a>
 
-### Creative Technologist · 3D Artist · Motion Designer · Developer
+</div>
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=00F7FF&center=true&vCenter=true&width=800&lines=I+turn+ideas+into+visual+experiences.;3D+%2B+Motion+%2B+Code.;Building+interactive+digital+experiences.;Exploring+AI+%2B+Creative+Technology.;Designing.+Building.+Experimenting](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&weight=500\&size=18\&duration=2800\&pause=900\&color=00F7FF\&center=true\&vCenter=true\&width=800\&lines=I+turn+ideas+into+visual+experiences.;3D+%2B+Motion+%2B+Code.;Building+interactive+digital+experiences.;Exploring+AI+%2B+Creative+Technology.;Designing.+Building.+Experimenting)." />
-
-\<br/>
-
-\<img src="[https://komarev.com/ghpvc/?username=Asvind7&style=for-the-badge&color=00F7FF&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Asvind7\&style=for-the-badge\&color=00F7FF\&label=PROFILE+VIEWS)" />
-
-\</div>
-
----
-
-\<div align="center">
-
-> **"I don't want to choose between art and technology.**
-> **I want to build where both meet."**
-
-\</div>
-
----
-
-# ◉ WHO AM I?
-
-```text
-┌───────────────────────────────────────────────────────────────┐
-│                                                               │
-│   ASVIND V.A                                                  │
-│   ───────────                                                 │
-│                                                               │
-│   Creative Technologist                                       │
-│                                                               │
-│   I build visual + interactive experiences by combining       │
-│   3D, motion design, frontend development and AI.             │
-│                                                               │
-│   ┌─────────────┐  ┌─────────────┐  ┌─────────────┐           │
-│   │    3D      │  │   MOTION    │  │    CODE     │           │
-│   │   BLENDER   │  │  AE / PR    │  │ REACT / JS  │           │
-│   └─────────────┘  └─────────────┘  └─────────────┘           │
-│                                                               │
-│                    + AI EXPERIMENTS                           │
-│                                                               │
-└───────────────────────────────────────────────────────────────┘
-```
-
-I'm an engineering graduate who enjoys working at the intersection of:
-
-**Visual Design × 3D × Motion × Web × AI**
-
-Instead of treating them as separate skills, I'm interested in combining them to create experiences that feel **alive, interactive and intentional.**
+<br>
 
 ---
 
-# ⚡ MY CREATIVE STACK
+<div align="center">
 
-\<div align="center">
+### ✦ I LIKE THE SPACE BETWEEN ART & TECHNOLOGY
 
-### `01` — BUILD
+**I create, experiment, learn and build across visual and technical disciplines.**
 
-\<img src="[https://skillicons.dev/icons?i=react,nextjs,js,ts,tailwind,threejs,python,fastapi,mongodb,git,github](https://skillicons.dev/icons?i=react,nextjs,js,ts,tailwind,threejs,python,fastapi,mongodb,git,github)" />
+</div>
 
-### `02` — CREATE
+<br>
 
-\<img src="[https://skillicons.dev/icons?i=blender,ae,pr,ps,ai](https://skillicons.dev/icons?i=blender,ae,pr,ps,ai)" />
+## ✦ ABOUT ME
 
-### `03` — EXPERIMENT
+I come from an engineering background, but my interests go far beyond traditional programming.
 
-\<img src="[https://skillicons.dev/icons?i=python,pytorch](https://skillicons.dev/icons?i=python,pytorch)" />
+I enjoy exploring the intersection of **visual creativity and technology** — moving between 3D, motion, video, frontend development, interactive web experiences and AI.
 
-\</div>
+For me, code is another creative medium.
 
----
+I like learning how things work, experimenting with different tools, combining disciplines and turning ideas into visual experiences.
 
-# 🧬 SKILL MATRIX
-
-```text
-                    CURRENT FOCUS
-                         │
-        ┌────────────────┼────────────────┐
-        │                │                │
-        ▼                ▼                ▼
-
-     CREATIVE          DEVELOPMENT          AI
-        │                   │                │
-        ├─ 3D               ├─ React         ├─ LLM
-        ├─ Motion           ├─ Next.js       ├─ RAG
-        ├─ Video            ├─ Three.js      ├─ Agents
-        ├─ Design           ├─ Tailwind      └─ Local AI
-        └─ Animation        └─ Python
-
-                         │
-                         ▼
-
-                CREATIVE TECHNOLOGY
-```
+<br>
 
 ---
 
-# 🎬 WHAT I LOVE BUILDING
+## 🎨 CREATIVE IDENTITY
 
-\<table>
-\<tr>
-\<td width="50%">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 🌀 Interactive 3D
+### 🎨 3D ARTIST
 
-Web experiences where 3D isn't just decoration.
+I enjoy creating worlds in 3D through:
 
-**Exploring**
+- Modeling
+- Materials
+- Lighting
+- Rendering
+- Animation
+- Procedural workflows
+- Geometry Nodes
+- Stylized environments
 
-- Three.js
-- Blender
+**Primary tool**
+
+`Blender`
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🎬 MOTION DESIGNER
+
+I enjoy using motion to communicate ideas through:
+
+- Motion graphics
+- Animation
+- Video editing
+- Visual storytelling
+- Camera movement
+- Compositing
+- Transitions
+- Cinematic visuals
+
+**Tools**
+
+`After Effects` · `Premiere Pro` · `DaVinci Resolve`
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 💻 CREATIVE DEVELOPER
+
+I enjoy building experiences around:
+
+- Interactive websites
+- Creative frontend
+- 3D websites
 - WebGL
-- GSAP
-- Scroll-driven experiences
-- 3D product websites
+- Scroll-based experiences
+- Web animation
+- Interactive interfaces
 
-\</td>
+**Technologies**
 
-\<td width="50%">
+`React` · `Next.js` · `Three.js` · `Tailwind CSS` · `GSAP`
 
-### 🤖 AI Products
+</td>
 
-Building useful applications around AI.
+<td width="50%" valign="top">
 
-**Exploring**
+### 🤖 AI EXPLORER
 
-- Local LLMs
+I like experimenting with:
+
+- Local AI
+- LLMs
 - RAG
 - AI agents
-- AI learning systems
-- Ollama
-- LLM-powered applications
+- AI applications
+- AI-assisted development
+- Personal AI systems
 
-\</td>
-\</tr>
+**Technologies**
 
-\<tr>
-\<td width="50%">
+`Python` · `FastAPI` · `Ollama` · `LLMs` · `MongoDB`
 
-### 🎞 Motion Design
+</td>
+</tr>
+</table>
 
-Turning static ideas into visual stories.
-
-**Working with**
-
-- After Effects
-- Premiere Pro
-- DaVinci Resolve
-- 3D animation
-- Motion graphics
-- Visual storytelling
-
-\</td>
-
-\<td width="50%">
-
-### 💻 Creative Development
-
-Code that feels more like an experience than a dashboard.
-
-**Building with**
-
-- React
-- Next.js
-- Three.js
-- Tailwind
-- GSAP
-- Python
-
-\</td>
-\</tr>
-\</table>
+<br>
 
 ---
 
-# 🚀 CURRENTLY BUILDING
+## ⚡ SKILLS & TECHNOLOGIES
 
-\<div align="center">
+### DEVELOPMENT
 
-### `01` — AI ADAPTIVE LEARNING PLATFORM
+<div align="center">
 
-**AI × Education × Personalization**
+<img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,python,fastapi,tailwind,threejs,mongodb,git,github&perline=6" />
 
-An adaptive learning system designed to change the learning experience based on the student.
+<br><br>
 
-`React` · `FastAPI` · `MongoDB` · `LLM` · `RAG`
+`GSAP`
 
----
+</div>
 
-### `02` — 3D INTERACTIVE LIGHTING EXPERIENCE
+### 3D & DESIGN
 
-**3D × Product Design × Web**
+<div align="center">
 
-An experimental product experience where users explore lighting products through an interactive 3D environment.
+<img src="https://skillicons.dev/icons?i=blender,figma&perline=6" />
 
-`Next.js` · `Three.js` · `Blender` · `GSAP`
+<br><br>
 
----
+`Geometry Nodes` · `3D Modeling` · `Materials` · `Lighting` · `Rendering` · `Animation`
 
-### `03` — PERSONAL AI OS
+</div>
 
-**AI × Productivity × Local Computing**
+### VIDEO & MOTION
 
-A personal workspace combining projects, documents, knowledge, AI assistants and productivity tools.
+<div align="center">
 
-`Next.js` · `Python` · `Local LLMs` · `RAG`
+`Adobe After Effects` &nbsp; `Adobe Premiere Pro` &nbsp; `DaVinci Resolve`
 
-\</div>
+<br>
 
----
+`Motion Graphics` · `Video Editing` · `Compositing` · `Visual Storytelling`
 
-# 🧪 LAB
+</div>
 
-> Not everything I build is meant to become a product.
+### AI & EXPERIMENTATION
 
-Some things are simply experiments.
+<div align="center">
 
-```text
-┌─────────────────────────────────────────────────────┐
-│                                                     │
-│  🧊  3D WEB EXPERIMENTS                             │
-│                                                     │
-│  🧠  LOCAL AI EXPERIMENTS                           │
-│                                                     │
-│  🎞  MOTION STUDIES                                 │
-│                                                     │
-│  🌐  INTERACTIVE PORTFOLIOS                         │
-│                                                     │
-│  🤖  AI AGENTS                                     │
-│                                                     │
-│  ⚙️  CREATIVE AUTOMATION                            │
-│                                                     │
-└─────────────────────────────────────────────────────┘
-```
+`LLMs` · `RAG` · `AI Agents` · `Local LLMs` · `Ollama` · `Prompt Engineering` · `AI Application Development`
 
-**The goal isn't to build everything.**
+</div>
 
-**The goal is to keep experimenting.**
+<br>
 
 ---
 
-# 📊 GITHUB // SYSTEM STATUS
+## ✦ HOW I LIKE TO CREATE
 
-\<div align="center">
+<div align="center">
 
-\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Asvind7&show_icons=true&theme=transparent&hide_border=true&title_color=00F7FF&icon_color=00F7FF&text_color=FFFFFF&ring_color=00F7FF](https://github-readme-stats.vercel.app/api?username=Asvind7\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=00F7FF\&icon_color=00F7FF\&text_color=FFFFFF\&ring_color=00F7FF)" />
+<table>
+<tr>
+<td align="center"><b>IDEA</b></td>
+<td>→</td>
+<td align="center"><b>DESIGN</b></td>
+<td>→</td>
+<td align="center"><b>3D</b></td>
+<td>→</td>
+<td align="center"><b>MOTION</b></td>
+<td>→</td>
+<td align="center"><b>CODE</b></td>
+<td>→</td>
+<td align="center"><b>INTERACTION</b></td>
+<td>→</td>
+<td align="center"><b>EXPERIENCE</b></td>
+</tr>
+</table>
 
-\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Asvind7&layout=compact&theme=transparent&hide_border=true&title_color=00F7FF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=Asvind7\&layout=compact\&theme=transparent\&hide_border=true\&title_color=00F7FF\&text_color=FFFFFF)" />
+<br>
 
-\</div>
+I don't see design, code, animation and technology as separate worlds.
 
-\<br/>
+**I like combining disciplines until they become one experience.**
 
-\<div align="center">
+</div>
 
-\<img src="[https://streak-stats.demolab.com?user=Asvind7&theme=transparent&hide_border=true&ring=00F7FF&fire=00F7FF&currStreakLabel=00F7FF&sideLabels=FFFFFF&dates=888888](https://streak-stats.demolab.com?user=Asvind7\&theme=transparent\&hide_border=true\&ring=00F7FF\&fire=00F7FF\&currStreakLabel=00F7FF\&sideLabels=FFFFFF\&dates=888888)" />
-
-\</div>
-
----
-
-# 📈 ACTIVITY // SIGNAL
-
-\<div align="center">
-
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Asvind7&bg_color=050505&color=00F7FF&line=00F7FF&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Asvind7\&bg_color=050505\&color=00F7FF\&line=00F7FF\&point=FFFFFF\&area=true\&hide_border=true)" width="95%"/>
-
-\</div>
-
----
-
-# 🗺️ 2026 // ROADMAP
-
-```text
-                         2026
-                           │
-        ┌──────────────────┼──────────────────┐
-        │                  │                  │
-        ▼                  ▼                  ▼
-      CREATE             BUILD              LEARN
-        │                  │                  │
-        │                  │                  │
-     Advanced            AI Products       Unreal
-        3D                  │              Engine
-        │                   │                 │
-     Motion                RAG             DaVinci
-     Design                │               Resolve
-        │                   │                 │
-        ▼                   ▼                 ▼
-   Visual Stories      Creative Apps      Real-time 3D
-                           │
-                           ▼
-                    CREATIVE TECHNOLOGIST
-```
-
-### 🎯 Goals
-
-- [ ] Build 5 meaningful projects
-- [ ] Master advanced Blender workflows
-- [ ] Go deeper into Three.js
-- [ ] Learn Unreal Engine
-- [ ] Improve DaVinci Resolve workflow
-- [ ] Build AI-powered products
-- [ ] Explore AI agents + RAG
-- [ ] Create better interactive 3D websites
-- [ ] Build a strong creative-tech portfolio
+<br>
 
 ---
 
-# 🧠 CURRENTLY LEARNING
+## ◌ BEYOND CODE
 
-```diff
-+ Three.js / WebGL
-+ Advanced Blender
-+ Geometry Nodes
-+ GSAP
-+ Unreal Engine
-+ DaVinci Resolve
-+ RAG architectures
-+ Local LLMs
-+ AI Agents
-+ Creative Web Development
-```
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🎨 3D ART
+
+Creating scenes, experimenting with lighting, materials, modeling, procedural workflows and visual compositions.
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🎞 VISUAL STORYTELLING
+
+Editing videos, creating motion graphics, experimenting with animation and understanding how visuals communicate an idea.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🎧 MUSIC
+
+Music is part of my creative process and often becomes background inspiration while working.
+
+</td>
+
+<td width="50%" valign="top">
+
+### 📚 READING
+
+Reading is one of the ways I learn, think, slow down and occasionally disconnect from screens.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🧪 EXPERIMENTATION
+
+Trying new software, technologies, workflows, AI models, rendering techniques and creative tools.
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🌐 EXPLORING THE WEB
+
+Discovering interesting websites, interactive experiences, creative experiments and new approaches to digital design.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🎮 DIGITAL WORLDS
+
+Interested in games, environments, real-time 3D and interactive digital experiences.
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🧠 LEARNING
+
+Continuously exploring new technologies, creative workflows and tools.
+
+</td>
+</tr>
+</table>
+
+<br>
 
 ---
 
-# 💭 DESIGN PHILOSOPHY
+## ✦ WHAT I USE TECHNOLOGY FOR
 
-\<div align="center">
+<div align="center">
 
-### DON'T JUST MAKE IT WORK.
+| Interest | Tools / Technologies |
+|:---|:---|
+| 🎨 3D Art | `Blender` |
+| 🧬 Procedural 3D | `Geometry Nodes` |
+| 🎬 Motion Design | `After Effects` |
+| 🎞 Video Editing | `Premiere Pro` |
+| 🎨 Color / Editing | `DaVinci Resolve` |
+| 🌐 Interactive Web | `React` / `Next.js` |
+| 🧊 3D Web | `Three.js` |
+| ✨ Web Animation | `GSAP` |
+| 🤖 AI Experiments | `Python` / `Ollama` |
+| 🧠 AI Applications | `FastAPI` / `LLMs` |
+| 🗄 Data | `MongoDB` |
+| 🖥 UI / Design | `Figma` |
 
-### MAKE IT FEEL.
+</div>
 
-\<br/>
-
-**Function → Interaction → Motion → Emotion**
-
-\</div>
-
----
-
-# 🌐 FIND ME
-
-\<div align="center">
-
-\<a href="[https://github.com/Asvind7](https://github.com/Asvind7)">
-\<img src="[https://img.shields.io/badge/GitHub-050505?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-050505?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-
-\<a href="[https://www.instagram.com/](https://www.instagram.com/)">
-\<img src="[https://img.shields.io/badge/Instagram-050505?style=for-the-badge&logo=instagram&logoColor=E4405F](https://img.shields.io/badge/Instagram-050505?style=for-the-badge\&logo=instagram\&logoColor=E4405F)"/>
-\</a>
-
-\</div>
+<br>
 
 ---
 
-\<div align="center">
+## 🧠 CURRENTLY LEARNING
 
-### `BUILDING IN PUBLIC.`
+<div align="center">
 
-### `LEARNING IN PUBLIC.`
+<table>
+<tr>
+<td align="center">Advanced Blender<br><sub>EXPLORING</sub></td>
+<td align="center">Geometry Nodes<br><sub>LEARNING</sub></td>
+<td align="center">Three.js<br><sub>BUILDING</sub></td>
+<td align="center">WebGL<br><sub>EXPLORING</sub></td>
+</tr>
+<tr>
+<td align="center">GSAP<br><sub>EXPERIMENTING</sub></td>
+<td align="center">Unreal Engine<br><sub>LEARNING</sub></td>
+<td align="center">DaVinci Resolve<br><sub>EXPLORING</sub></td>
+<td align="center">RAG Architectures<br><sub>EXPERIMENTING</sub></td>
+</tr>
+<tr>
+<td align="center">Local LLMs<br><sub>EXPLORING</sub></td>
+<td align="center">AI Agents<br><sub>EXPERIMENTING</sub></td>
+<td align="center">Creative Web Development<br><sub>BUILDING</sub></td>
+<td align="center">Web Performance<br><sub>LEARNING</sub></td>
+</tr>
+<tr>
+<td align="center" colspan="2">Responsive 3D Experiences<br><sub>EXPLORING</sub></td>
+<td align="center" colspan="2">Interactive Experiences<br><sub>EXPERIMENTING</sub></td>
+</tr>
+</table>
 
-### `EXPERIMENTING IN PUBLIC.`
+</div>
 
-\<br/>
+<br>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:111827,100:050505&height=140&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00F7FF,50:111827,100:050505\&height=140\&section=footer)"/>
+---
 
-\</div>
+<div align="center">
+
+## 💭 CREATIVE MINDSET
+
+<br>
+
+### **Technology opens the door. Creativity decides where to go.**
+
+I enjoy learning the tools — but the interesting part is discovering what they can become when combined.
+
+</div>
+
+<br>
+
+---
+
+<div align="center">
+
+## 🔄 MY LOOP
+
+<br>
+
+### `LEARN` &nbsp; → &nbsp; `EXPERIMENT` &nbsp; → &nbsp; `BUILD` &nbsp; → &nbsp; `BREAK` &nbsp; → &nbsp; `IMPROVE` &nbsp; → &nbsp; `REPEAT`
+
+<br>
+
+<sub>I learn best when I turn curiosity into something tangible.</sub>
+
+</div>
+
+<br>
+
+---
+
+# 📊 GITHUB ACTIVITY
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Asvind7&show_icons=true&hide_border=true&bg_color=00000000&title_color=00F7FF&icon_color=00F7FF&text_color=A1A1AA&ring_color=00F7FF&include_all_commits=true" height="170" alt="GitHub Stats"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Asvind7&layout=compact&hide_border=true&bg_color=00000000&title_color=00F7FF&text_color=A1A1AA&langs_count=8" height="170" alt="Top Languages"/>
+
+<br><br>
+
+<img src="https://streak-stats.demolab.com?user=Asvind7&theme=transparent&hide_border=true&ring=00F7FF&fire=00F7FF&currStreakLabel=00F7FF&sideLabels=A1A1AA&dates=666666&currStreakNum=FFFFFF&sideNums=FFFFFF" width="70%" alt="GitHub Streak"/>
+
+<br><br>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Asvind7&bg_color=00000000&color=A1A1AA&line=00F7FF&point=FFFFFF&area=true&hide_border=true&custom_title=Creative%20Activity" width="95%" alt="GitHub Activity Graph"/>
+
+</div>
+
+<br>
+
+---
+
+# LET'S CONNECT
+
+<div align="center">
+
+If you enjoy the intersection of **art, technology, 3D, motion, code and experimentation**, feel free to connect.
+
+<br>
+
+<a href="https://github.com/Asvind7">
+  <img src="https://img.shields.io/badge/GitHub-050505?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
+</a>
+&nbsp;
+<a href="https://www.instagram.com/asvind.visuals/">
+  <img src="https://img.shields.io/badge/Instagram-050505?style=for-the-badge&logo=instagram&logoColor=00F7FF" alt="Instagram"/>
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/asvind-v-a-130076377/">
+  <img src="https://img.shields.io/badge/LinkedIn-050505?style=for-the-badge&logo=linkedin&logoColor=00F7FF" alt="LinkedIn"/>
+</a>
+&nbsp;
+<a href="https://asvind-portfolio-3d-sand.vercel.app/">
+  <img src="https://img.shields.io/badge/✦%20EXPLORE%20MY%20PORTFOLIO-00F7FF?style=for-the-badge&logo=vercel&logoColor=050505" alt="Portfolio"/>
+</a>
+
+</div>
+
+<br><br>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,45:111827,100:050505&height=120&section=footer&text=CREATE%20%C2%B7%20EXPERIMENT%20%C2%B7%20EVOLVE&fontSize=18&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
+
+</div>
