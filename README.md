@@ -18,9 +18,9 @@
   <!-- LIVE TOP LANGUAGES (DARK #0D1117 + ORANGE #FF5500) -->
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Asvind7&layout=compact&bg_color=0D1117&border_color=30363D&title_color=FF5500&text_color=C9D1D9" alt="Live Top Languages" />
   <br /><br />
-  <!-- LIVE CONTRIBUTION HEATMAP WITH DARK EMPTY SQUARES & ORANGE COMMITS -->
+  <!-- LIVE CONTRIBUTION HEATMAP (ORANGE #FF5500) -->
   <a href="https://github.com/Asvind7">
-    <img width="100%" src="https://ssr-contributions-svg.vercel.app/_/Asvind7?chart=calendar&format=svg&weeks=52&theme=dark&widget_size=large&dark=true" alt="Asvind7 Dark Contribution Calendar" />
+    <img width="100%" src="https://ghchart.rshah.org/FF5500/Asvind7" alt="Asvind7 Contribution Calendar" />
   </a>
   <br /><br />
   <a href="https://github.com/Asvind7">
