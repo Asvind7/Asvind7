@@ -1,0 +1,131 @@
+<svg width="1000" height="390" viewBox="0 0 1000 390" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .mono { font-family: 'Courier New', monospace; font-weight: 700; letter-spacing: 1.5px; }
+      .head { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-weight: 800; }
+      .sub { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-weight: 500; }
+      .sw { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-weight: 900; }
+    </style>
+  </defs>
+
+  
+  <rect width="1000" height="62" rx="14" fill="#0D1117" stroke="#30363D" />
+  <rect x="0" y="17" width="4" height="28" rx="2" fill="#FF5500" />
+  <text x="28" y="37" fill="#FF5500" font-size="14" class="mono">(02)</text>
+  <text x="78" y="38" fill="#FFFFFF" font-size="22" class="head">Disciplines &amp; Toolbox</text>
+  <text x="790" y="37" fill="#8B949E" font-size="11" class="mono">[ CORE CREATIVE STACK ]</text>
+
+  
+  
+  <g transform="translate(0, 78)">
+    <rect width="238" height="312" rx="14" fill="#0D1117" stroke="#30363D" />
+    
+    <rect x="20" y="20" width="46" height="46" rx="12" fill="#161B22" stroke="#FF5500" stroke-opacity="0.5" />
+    <polygon points="43,30 55,37 55,50 43,57 31,50 31,37" stroke="#FF5500" stroke-width="1.8" fill="none" />
+    <polyline points="31,37 43,44 55,37" stroke="#FF5500" stroke-width="1.8" fill="none" />
+    <line x1="43" y1="44" x2="43" y2="57" stroke="#FF5500" stroke-width="1.8" />
+
+    <text x="162" y="47" fill="#FF5500" font-size="11" class="mono">01 // 3D</text>
+    <text x="20" y="98" fill="#FFFFFF" font-size="20" class="head">3D Art</text>
+    <text x="20" y="120" fill="#8B949E" font-size="12" class="sub">Modeling, Lighting &amp; LookDev</text>
+
+    
+    <rect x="20" y="140" width="198" height="36" rx="8" fill="#161B22" stroke="#30363D" />
+    <circle cx="40" cy="158" r="8" stroke="#FF5500" stroke-width="2.2" />
+    <circle cx="40" cy="158" r="3" fill="#FF5500" />
+    <text x="58" y="162" fill="#FFFFFF" font-size="12" class="head">Blender 3D</text>
+
+    
+    <text x="20" y="204" fill="#C9D1D9" font-size="11" class="mono">MODELING &amp; SHADERS</text>
+    <rect x="20" y="212" width="198" height="5" rx="2.5" fill="#21262D" />
+    <rect x="20" y="212" width="184" height="5" rx="2.5" fill="#FF5500" />
+
+    <text x="20" y="246" fill="#C9D1D9" font-size="11" class="mono">CYCLES &amp; ANIMATION</text>
+    <rect x="20" y="254" width="198" height="5" rx="2.5" fill="#21262D" />
+    <rect x="20" y="254" width="176" height="5" rx="2.5" fill="#FF5500" />
+  </g>
+
+  
+  <g transform="translate(254, 78)">
+    <rect width="238" height="312" rx="14" fill="#0D1117" stroke="#30363D" />
+    
+    <rect x="20" y="20" width="46" height="46" rx="12" fill="#161B22" stroke="#FF5500" stroke-opacity="0.5" />
+    <polyline points="37,36 30,43 37,50" stroke="#FF5500" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <polyline points="49,36 56,43 49,50" stroke="#FF5500" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="45" y1="34" x2="41" y2="52" stroke="#FF5500" stroke-width="2" stroke-linecap="round" />
+
+    <text x="155" y="47" fill="#FF5500" font-size="11" class="mono">02 // WEB</text>
+    <text x="20" y="98" fill="#FFFFFF" font-size="20" class="head">Frontend</text>
+    <text x="20" y="120" fill="#8B949E" font-size="12" class="sub">Interactive Web &amp; UI Systems</text>
+
+    
+    <rect x="20" y="140" width="198" height="36" rx="8" fill="#161B22" stroke="#30363D" />
+    <text x="31" y="162" fill="#FF5500" font-size="12" class="mono">&lt;/&gt;</text>
+    <text x="62" y="162" fill="#FFFFFF" font-size="12" class="head">React • TS • CSS</text>
+
+    
+    <text x="20" y="204" fill="#C9D1D9" font-size="11" class="mono">REACT &amp; JAVASCRIPT</text>
+    <rect x="20" y="212" width="198" height="5" rx="2.5" fill="#21262D" />
+    <rect x="20" y="212" width="182" height="5" rx="2.5" fill="#FF5500" />
+
+    <text x="20" y="246" fill="#C9D1D9" font-size="11" class="mono">MODERN UI &amp; TAILWIND</text>
+    <rect x="20" y="254" width="198" height="5" rx="2.5" fill="#21262D" />
+    <rect x="20" y="254" width="174" height="5" rx="2.5" fill="#FF5500" />
+  </g>
+
+  
+  <g transform="translate(508, 78)">
+    <rect width="238" height="312" rx="14" fill="#0D1117" stroke="#30363D" />
+    
+    <rect x="20" y="20" width="46" height="46" rx="12" fill="#161B22" stroke="#FF5500" stroke-opacity="0.5" />
+    <path d="M43 30 L53 45 L47 54 L39 54 L33 45 Z" stroke="#FF5500" stroke-width="1.8" fill="none" stroke-linejoin="round" />
+    <circle cx="43" cy="43" r="2.2" fill="#FF5500" />
+    <line x1="43" y1="30" x2="43" y2="41" stroke="#FF5500" stroke-width="1.6" />
+
+    <text x="155" y="47" fill="#FF5500" font-size="11" class="mono">03 // ART</text>
+    <text x="20" y="98" fill="#FFFFFF" font-size="20" class="head">Motion Design</text>
+    <text x="20" y="120" fill="#8B949E" font-size="12" class="sub">Kinetic Type &amp; Visual FX</text>
+
+    
+    <rect x="20" y="140" width="198" height="36" rx="8" fill="#161B22" stroke="#30363D" />
+    <rect x="30" y="148" width="22" height="20" rx="4" fill="#FF5500" />
+    <text x="34" y="162" fill="#0D1117" font-size="11" class="sw">Ae</text>
+    <text x="60" y="162" fill="#FFFFFF" font-size="12" class="head">After Effects</text>
+
+    
+    <text x="20" y="204" fill="#C9D1D9" font-size="11" class="mono">KINETIC TYPOGRAPHY</text>
+    <rect x="20" y="212" width="198" height="5" rx="2.5" fill="#21262D" />
+    <rect x="20" y="212" width="186" height="5" rx="2.5" fill="#FF5500" />
+
+    <text x="20" y="246" fill="#C9D1D9" font-size="11" class="mono">KEYFRAME &amp; UI MOTION</text>
+    <rect x="20" y="254" width="198" height="5" rx="2.5" fill="#21262D" />
+    <rect x="20" y="254" width="178" height="5" rx="2.5" fill="#FF5500" />
+  </g>
+
+  
+  <g transform="translate(762, 78)">
+    <rect width="238" height="312" rx="14" fill="#0D1117" stroke="#30363D" />
+    
+    <rect x="20" y="20" width="46" height="46" rx="12" fill="#161B22" stroke="#FF5500" stroke-opacity="0.5" />
+    <polygon points="38,34 53,43 38,52" fill="#FF5500" />
+
+    <text x="155" y="47" fill="#FF5500" font-size="11" class="mono">04 // CUT</text>
+    <text x="20" y="98" fill="#FFFFFF" font-size="20" class="head">Video Editing</text>
+    <text x="20" y="120" fill="#8B949E" font-size="12" class="sub">High-Retention Storytelling</text>
+
+    
+    <rect x="20" y="140" width="198" height="36" rx="8" fill="#161B22" stroke="#30363D" />
+    <rect x="30" y="148" width="22" height="20" rx="4" fill="#FF5500" />
+    <text x="34" y="162" fill="#0D1117" font-size="11" class="sw">Pr</text>
+    <text x="60" y="162" fill="#FFFFFF" font-size="12" class="head">Premiere Pro</text>
+
+    
+    <text x="20" y="204" fill="#C9D1D9" font-size="11" class="mono">BEAT-SYNC &amp; PACING</text>
+    <rect x="20" y="212" width="198" height="5" rx="2.5" fill="#21262D" />
+    <rect x="20" y="212" width="188" height="5" rx="2.5" fill="#FF5500" />
+
+    <text x="20" y="246" fill="#C9D1D9" font-size="11" class="mono">SOUND &amp; COLOR GRADE</text>
+    <rect x="20" y="254" width="198" height="5" rx="2.5" fill="#21262D" />
+    <rect x="20" y="254" width="172" height="5" rx="2.5" fill="#FF5500" />
+  </g>
+</svg>
