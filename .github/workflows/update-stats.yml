@@ -1,0 +1,84 @@
+name: Update GitHub Stats SVG
+
+on:
+  schedule:
+    - cron: '0 0 * * *' # Runs daily at 00:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Update stats.svg with all-time GitHub stats
+        run: |
+          python3 - <<'EOF'
+          import json, re, urllib.request
+          from datetime import datetime
+
+          USER = "Asvind7"
+          START_YEAR = 2024
+          CURRENT_YEAR = datetime.utcnow().year
+
+          def fetch(url):
+              req = urllib.request.Request(url, headers={"User-Agent": "github-actions"})
+              with urllib.request.urlopen(req, timeout=15) as r:
+                  return r.read().decode("utf-8")
+
+          # 1. All-time contributions (2024 .. current year)
+          total_contribs = 0
+          for y in range(START_YEAR, CURRENT_YEAR + 1):
+              html = fetch(f"https://github.com/users/{USER}/contributions?from={y}-01-01&to={y}-12-31")
+              m = re.search(r"([\d,]+)\s+contributions?\s+in", html)
+              if m:
+                  total_contribs += int(m.group(1).replace(",", ""))
+
+          # 2. Public repos & top languages
+          user_data = json.loads(fetch(f"https://api.github.com/users/{USER}"))
+          public_repos = f"{user_data['public_repos']:02d}"
+
+          repos = json.loads(fetch(f"https://api.github.com/users/{USER}/repos?per_page=100"))
+          langs = {}
+          total_bytes = 0
+          for repo in repos:
+              if not repo.get("fork") and repo.get("languages_url"):
+                  l_data = json.loads(fetch(repo["languages_url"]))
+                  for k, v in l_data.items():
+                      langs[k] = langs.get(k, 0) + v
+                      total_bytes += v
+
+          top = sorted(langs.items(), key=lambda x: x[1], reverse=True)
+          short = {"JavaScript": "JS", "TypeScript": "TS", "Python": "PY", "HTML": "HTML", "CSS": "CSS"}
+          def fmt_lang(item):
+              name, val = item
+              pct = round((val / total_bytes) * 100, 1) if total_bytes else 0
+              return f"{short.get(name, name.upper())} {pct}%"
+
+          top1 = fmt_lang(top[0]) if len(top) > 0 else "N/A"
+          top2 = fmt_lang(top[1]) if len(top) > 1 else ""
+          top3 = fmt_lang(top[2]) if len(top) > 2 else ""
+          sub_langs = " • ".join(x for x in [top2, top3] if x)
+
+          with open("stats.svg", "r", encoding="utf-8") as f:
+              svg = f.read()
+
+          svg = re.sub(r'(<text x="22" y="84" fill="#FFFFFF" font-size="38" class="num">)[^<]+(</text>)', rf'\g<1>{total_contribs}\g<2>', svg, count=1)
+          svg = re.sub(r'(<text x="22" y="108" fill="#FF5500" font-size="11" class="mono">)[^<]+(</text>)', rf'\g<1>ALL-TIME ({START_YEAR}–{CURRENT_YEAR})\g<2>', svg, count=1)
+          svg = re.sub(r'(REPOSITORIES</text>\s*<text x="22" y="84" fill="#FFFFFF" font-size="38" class="num">)[^<]+(</text>)', rf'\g<1>{public_repos}\g<2>', svg, count=1)
+          svg = re.sub(r'(<text x="22" y="76" fill="#FFFFFF" font-size="22" class="num">)[^<]+(</text>)', rf'\g<1>{top1}\g<2>', svg, count=1)
+          svg = re.sub(r'(<text x="22" y="106" fill="#FF5500" font-size="11" class="mono">)[^<]+(</text>)', rf'\g<1>{sub_langs}\g<2>', svg, count=1)
+
+          with open("stats.svg", "w", encoding="utf-8") as f:
+              f.write(svg)
+          EOF
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git diff --quiet stats.svg || (git add stats.svg && git commit -m "chore: update all-time GitHub stats" && git push)

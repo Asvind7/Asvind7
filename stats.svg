@@ -18,7 +18,7 @@
   <g transform="translate(0, 78)">
     <rect width="238" height="127" rx="14" fill="#0D1117" stroke="#30363D" />
     <text x="22" y="36" fill="#8B949E" font-size="11" class="mono">CONTRIBUTIONS</text>
-    <text x="22" y="84" fill="#FFFFFF" font-size="38" class="num">61+</text>
+    <text x="22" y="84" fill="#FFFFFF" font-size="38" class="num">82</text>
     <text x="22" y="108" fill="#FF5500" font-size="11" class="mono">LAST YEAR COMMITS</text>
   </g>
 
@@ -32,14 +32,14 @@
   <g transform="translate(508, 78)">
     <rect width="238" height="127" rx="14" fill="#0D1117" stroke="#30363D" />
     <text x="22" y="36" fill="#8B949E" font-size="11" class="mono">REPOSITORIES</text>
-    <text x="22" y="84" fill="#FFFFFF" font-size="38" class="num">07+</text>
+    <text x="22" y="84" fill="#FFFFFF" font-size="38" class="num">07</text>
     <text x="22" y="108" fill="#FF5500" font-size="11" class="mono">PUBLIC PORTFOLIO</text>
   </g>
 
   <g transform="translate(762, 78)">
     <rect width="238" height="127" rx="14" fill="#0D1117" stroke="#30363D" />
     <text x="22" y="36" fill="#8B949E" font-size="11" class="mono">TOP LANGUAGES</text>
-    <text x="22" y="76" fill="#FFFFFF" font-size="22" class="num">JS 87%</text>
-    <text x="22" y="106" fill="#FF5500" font-size="11" class="mono">HTML 6% • CSS 5%</text>
+    <text x="22" y="76" fill="#FFFFFF" font-size="22" class="num">JS 86.8%</text>
+    <text x="22" y="106" fill="#FF5500" font-size="11" class="mono">HTML 5.8% • PY 4.9%</text>
   </g>
 </svg>
