@@ -1,0 +1,22 @@
+<svg width="1000" height="120" viewBox="0 0 1000 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .mono { font-family: 'Courier New', monospace; font-weight: 700; letter-spacing: 1.5px; }
+      .head { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-weight: 800; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="120" rx="16" fill="#0D1117" stroke="#30363D" />
+  <rect x="0" y="26" width="4" height="28" rx="2" fill="#FF5500" />
+
+  <text x="28" y="45" fill="#FF5500" font-size="14" class="mono">(05)</text>
+  <text x="78" y="46" fill="#FFFFFF" font-size="22" class="head">Say Hi &amp; Connect</text>
+
+  
+  <rect x="755" y="24" width="215" height="36" rx="18" fill="#FF5500" />
+  <text x="782" y="47" fill="#0D1117" font-size="12" class="mono">GITHUB @ASVIND7 ↗</text>
+
+  <line x1="28" y1="74" x2="972" y2="74" stroke="#21262D" stroke-width="1" />
+  <text x="28" y="99" fill="#8B949E" font-size="11" class="mono">ASVIND V A — 3D ART • FRONTEND • MOTION DESIGN • VIDEO EDITING</text>
+  <text x="845" y="99" fill="#FF5500" font-size="11" class="mono">© 2026 PORTFOLIO</text>
+</svg>
