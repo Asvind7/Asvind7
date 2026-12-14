@@ -1,123 +1,33 @@
-<!--
-  ASVIND7 — CREATIVE TECHNOLOGIST
-  GitHub Profile README
-  Add your portrait at: assets/asvind-profile.png
--->
+<!-- ======================================================================= -->
+<!--  ASVIND V A — INTERACTIVE PORTFOLIO README (SINGLE-FILE EDITION)        -->
+<!-- ======================================================================= -->
 
+<!-- (00) ANIMATED EDITORIAL HERO HEADER -->
 <div align="center">
-
-<table border="0" width="100%">
-<tr>
-<td width="58%" valign="middle">
-
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=14&duration=2500&pause=1000&color=D5FF35&width=350&lines=HELLO%2C+I'M+ASVIND.;CREATIVE+TECHNOLOGIST.;DESIGN+MEETS+TECHNOLOGY." alt="Introduction" />
-
-# ASVIND V.A.
-
-### CREATIVE TECHNOLOGIST
-
-**3D ARTIST · MOTION DESIGNER · VIDEO EDITOR · FRONTEND DEVELOPER**
-
-I build visual experiences by combining creativity, design and technology.
-
-<br/>
-
-<a href="https://asvind-portfolio-3d-sand.vercel.app/">PORTFOLIO ↗</a> ·
-<a href="https://github.com/Asvind7">GITHUB ↗</a>
-
-</td>
-<td width="42%" align="center" valign="middle">
-
-<img src="./assets/asvind-profile.png" width="100%" alt="Asvind V.A. Profile Portrait"/>
-
-</td>
-</tr>
-</table>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=D5FF35&height=38&section=header&text=✦%20BLENDER%20✦%20MOTION%20DESIGN%20✦%20VIDEO%20✦%20REACT%20✦%20THREE.JS%20✦&fontSize=15&fontColor=101312&animation=twinkling" width="100%" alt="Skills ticker"/>
-
+  <img src="data:image/svg+xml,%3Csvg width='1000' height='440' viewBox='0 0 1000 440' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cdefs%3E%3ClinearGradient id='bgGrad' x1='0' y1='0' x2='1000' y2='440' gradientUnits='userSpaceOnUse'%3E%3Cstop offset='0%25' stop-color='%230D1117'/%3E%3Cstop offset='60%25' stop-color='%2314181F'/%3E%3Cstop offset='100%25' stop-color='%231E242B'/%3E%3C/linearGradient%3E%3Cpattern id='grid' width='40' height='40' patternUnits='userSpaceOnUse'%3E%3Cpath d='M 40 0 L 0 0 0 40' fill='none' stroke='%23ffffff' stroke-opacity='0.04' stroke-width='1'/%3E%3C/pattern%3E%3Cstyle%3E.mono%7Bfont-family:Courier New,monospace;letter-spacing:2px;font-weight:700%7D.title%7Bfont-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;font-weight:900%7D.outline-text%7Bfont-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;font-weight:900;fill:transparent;stroke:%23FFFFFF;stroke-width:1.5px%7D.marquee-text%7Bfont-family:Courier New,monospace;font-weight:900;font-size:16px;fill:%230D1117;letter-spacing:1.5px%7D%40keyframes pulseSquare%7B0%25,100%25%7Bopacity:1;transform:scale(1)%7D50%25%7Bopacity:.3;transform:scale(.85)%7D%7D.blink-sq%7Banimation:pulseSquare 2s infinite ease-in-out;transform-origin:center%7D%40keyframes scrollTicker%7B0%25%7Btransform:translateX(0px)%7D100%25%7Btransform:translateX(-860px)%7D%7D.ticker-track%7Banimation:scrollTicker 14s linear infinite%7D%40keyframes roleFade1%7B0%25,22%25%7Bopacity:1;transform:translateY(0)%7D25%25,100%25%7Bopacity:0;transform:translateY(-10px)%7D%7D%40keyframes roleFade2%7B0%25,25%25%7Bopacity:0;transform:translateY(10px)%7D27%25,47%25%7Bopacity:1;transform:translateY(0)%7D50%25,100%25%7Bopacity:0;transform:translateY(-10px)%7D%7D%40keyframes roleFade3%7B0%25,50%25%7Bopacity:0;transform:translateY(10px)%7D52%25,72%25%7Bopacity:1;transform:translateY(0)%7D75%25,100%25%7Bopacity:0;transform:translateY(-10px)%7D%7D%40keyframes roleFade4%7B0%25,75%25%7Bopacity:0;transform:translateY(10px)%7D77%25,97%25%7Bopacity:1;transform:translateY(0)%7D100%25%7Bopacity:0;transform:translateY(-10px)%7D%7D.r1%7Banimation:roleFade1 10s infinite%7D.r2%7Banimation:roleFade2 10s infinite%7D.r3%7Banimation:roleFade3 10s infinite%7D.r4%7Banimation:roleFade4 10s infinite%7D%40keyframes floatCube%7B0%25,100%25%7Btransform:translateY(0px) rotate(0deg)%7D50%25%7Btransform:translateY(-12px) rotate(6deg)%7D%7D.wireframe-art%7Banimation:floatCube 6s ease-in-out infinite;transform-origin:790px 190px%7D%3C/style%3E%3C/defs%3E%3Crect width='1000' height='440' rx='16' fill='url(%23bgGrad)'/%3E%3Crect width='1000' height='440' rx='16' fill='url(%23grid)'/%3E%3Crect x='.5' y='.5' width='999' height='439' rx='15.5' stroke='%2330363D'/%3E%3Ctext x='45' y='42' fill='%238B949E' font-size='11' class='mono'%3E%40ASVIND7%3C/text%3E%3Ctext x='445' y='42' fill='%238B949E' font-size='11' class='mono'%3E(PORTFOLIO // 2026)%3C/text%3E%3Ctext x='795' y='42' fill='%238B949E' font-size='11' class='mono'%3EON GITHUB SINCE 2024%3C/text%3E%3Cg class='wireframe-art' opacity='.85'%3E%3Ccircle cx='790' cy='195' r='125' stroke='%23D9FF00' stroke-opacity='.18' stroke-width='1' stroke-dasharray='4 6'/%3E%3Ccircle cx='790' cy='195' r='85' stroke='%23FFFFFF' stroke-opacity='.12' stroke-width='1'/%3E%3Cpolygon points='790,115 860,155 860,235 790,275 720,235 720,155' fill='%23D9FF00' fill-opacity='.03' stroke='%23D9FF00' stroke-width='1.5'/%3E%3Cpolyline points='720,155 790,195 860,155' fill='none' stroke='%23D9FF00' stroke-width='1.5'/%3E%3Cline x1='790' y1='195' x2='790' y2='275' stroke='%23D9FF00' stroke-width='1.5'/%3E%3Cline x1='790' y1='195' x2='835' y2='195' stroke='%23FF4D4D' stroke-width='2'/%3E%3Cline x1='790' y1='195' x2='790' y2='150' stroke='%234DFF88' stroke-width='2'/%3E%3Cline x1='790' y1='195' x2='760' y2='220' stroke='%234DA6FF' stroke-width='2'/%3E%3Ctext x='735' y='305' fill='%238B949E' font-size='10' class='mono'%3E%5B CYCLES // OPTIX VIEWPORT %5D%3C/text%3E%3C/g%3E%3Crect x='45' y='96' width='12' height='12' fill='%23D9FF00' class='blink-sq'/%3E%3Ctext x='68' y='107' fill='%23D9FF00' font-size='14' class='mono'%3EHI, I'M%3C/text%3E%3Ctext x='43' y='182' fill='%23FFFFFF' font-size='76' letter-spacing='-2' class='title'%3EASVIND V A%3C/text%3E%3Ctext x='45' y='242' font-size='44' letter-spacing='1' class='outline-text'%3ECREATIVE DEVELOPER%3C/text%3E%3Cg font-size='22' class='mono' fill='%23D9FF00'%3E%3Ctext x='45' y='286' class='r1'%3E%26gt; 3D ARTIST %26amp; BLENDER TECHNICAL ARTIST%3C/text%3E%3Ctext x='45' y='286' class='r2'%3E%26gt; FRONTEND %26amp; WEBGL DEVELOPER%3C/text%3E%3Ctext x='45' y='286' class='r3'%3E%26gt; MOTION GRAPHICS DESIGNER%3C/text%3E%3Ctext x='45' y='286' class='r4'%3E%26gt; HIGH-RETENTION VIDEO EDITOR%3C/text%3E%3C/g%3E%3Ctext x='45' y='352' fill='%238B949E' font-size='11' class='mono'%3E(SCROLL)%3C/text%3E%3Ctext x='125' y='353' fill='%23D9FF00' font-size='14' class='mono'%3E%E2%86%93%3C/text%3E%3Ctext x='805' y='352' fill='%238B949E' font-size='10' class='mono'%3EKANYAKUMARI // IN%3C/text%3E%3Cg transform='translate(0, 382)'%3E%3Crect width='1000' height='58' fill='%23D9FF00'/%3E%3Cg class='ticker-track'%3E%3Ctext x='20' y='35' class='marquee-text'%3EBLENDER 3D %E2%9C%A6 REACT %26amp; TYPESCRIPT %E2%9C%A6 AFTER EFFECTS %E2%9C%A6 GEOMETRY NODES %E2%9C%A6 PREMIERE PRO %E2%9C%A6 THREE.JS %E2%9C%A6 PYTHON BPY %E2%9C%A6 BLENDER 3D %E2%9C%A6 REACT %26amp; TYPESCRIPT %E2%9C%A6 AFTER EFFECTS %E2%9C%A6 GEOMETRY NODES %E2%9C%A6 PREMIERE PRO %E2%9C%A6 THREE.JS %E2%9C%A6 PYTHON BPY %E2%9C%A6%3C/text%3E%3C/g%3E%3C/g%3E%3C/svg%3E" width="100%" alt="Asvind V A — Creative Developer, 3D Artist, Motion Designer & Video Editor" />
 </div>
 
-## (01) About
+<!-- NAVIGATION BAR & STATUS BADGES -->
+<p align="left">
+  <a href="#01-about"><img src="https://img.shields.io/badge/01-ABOUT-0D1117?style=for-the-badge&labelColor=D9FF00" alt="About" /></a>
+  <a href="#02-selected-work"><img src="https://img.shields.io/badge/02-WORK-0D1117?style=for-the-badge&labelColor=D9FF00" alt="Work" /></a>
+  <a href="#03-toolbox"><img src="https://img.shields.io/badge/03-TOOLBOX-0D1117?style=for-the-badge&labelColor=D9FF00" alt="Toolbox" /></a>
+  <a href="#04-by-the-numbers"><img src="https://img.shields.io/badge/04-STATS-0D1117?style=for-the-badge&labelColor=D9FF00" alt="Stats" /></a>
+  <a href="#05-say-hi"><img src="https://img.shields.io/badge/05-CONTACT-0D1117?style=for-the-badge&labelColor=D9FF00" alt="Contact" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Asvind7&style=for-the-badge&color=0D1117&labelColor=D9FF00&label=VIEWS" alt="Profile Views" />
+</p>
 
-I'm a multidisciplinary creative working across **3D, motion graphics, video production and frontend development**.
+---
 
-I enjoy experimenting with different tools and technologies to transform ideas into engaging visual experiences — from 3D animations and cinematic visuals to interactive websites.
+## `(01)` About
 
-Currently exploring creative development, AI-powered workflows and building digital products.
+I am an **Information Technology undergraduate** at St. Joseph College of Engineering and a multidisciplinary **Creative Developer, 3D Artist, Motion Designer, and Video Editor**. I bridge interactive frontend engineering with procedural 3D graphics and high-retention visual storytelling—building everything from React web experiences and custom Python (`bpy`) / ExtendScript automation tools to audio-reactive Blender simulations and beat-synced edits.
 
-## (02) Selected Work
-
-| Project | Description |
-|---|---|
-| **3D Art & Animation** | Cinematic scenes, environments, product visualization and animation. |
-| **Motion Graphics** | Visual storytelling, typography, compositing and motion design. |
-| **Video Production** | Editing, post-production and cinematic content. |
-| **Creative Development** | Interactive websites, 3D web experiences and animations. |
-| **Ferron** | My creative technology and digital products venture. |
-
-[Explore my portfolio →](https://asvind-portfolio-3d-sand.vercel.app/)
-
-## (03) Creative Toolkit
-
-**01 — 3D & Real-time**
-
-<img src="https://skillicons.dev/icons?i=blender,unreal,threejs" alt="3D tools"/>
-
-Blender · Unreal Engine · Three.js
-
-**02 — Motion & Video**
-
-<img src="https://skillicons.dev/icons?i=ae,pr" alt="Motion and video tools"/>
-
-After Effects · Premiere Pro · DaVinci Resolve
-
-**03 — Frontend Development**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,gsap" alt="Frontend tools"/>
-
-HTML · CSS · JavaScript · TypeScript · React · Next.js · Tailwind CSS · GSAP
-
-**04 — Design & Development Tools**
-
-<img src="https://skillicons.dev/icons?i=ps,figma,git,github,vscode,python" alt="Other tools"/>
-
-Photoshop · Figma · Git · GitHub · VS Code · Python
-
-## (04) Currently Exploring
-
-- Advanced Blender workflows and Unreal Engine.
-- Interactive 3D experiences using React and Three.js.
-- Better motion design and visual storytelling.
-- AI-powered creative tools and automation.
-- Building Ferron and independent digital products.
-
-## (05) GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Asvind7&show_icons=true&theme=transparent&hide_border=true&title_color=D5FF35&icon_color=D5FF35&text_color=AAAAAA" width="48%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Asvind7&layout=compact&theme=transparent&hide_border=true&title_color=D5FF35&text_color=AAAAAA" width="48%"/>
-
-<img src="https://streak-stats.demolab.com?user=Asvind7&theme=transparent&hide_border=true&ring=D5FF35&fire=D5FF35&currStreakLabel=D5FF35" width="75%"/>
-
-</div>
-
-## (06) Let's Connect
-
-Interested in creative collaborations, interesting projects and opportunities.
-
-<div align="center">
-
-<a href="https://www.instagram.com/asvind.visuals/">INSTAGRAM</a> ·
-<a href="https://www.linkedin.com/in/asvind-v-a-130076377/">LINKEDIN</a> ·
-<a href="https://asvind-portfolio-3d-sand.vercel.app/">PORTFOLIO</a>
-
-<br/><br/>
-
-**CREATIVITY MEETS TECHNOLOGY.**
-
-<img src="https://komarev.com/ghpvc/?username=Asvind7&style=flat-square&color=D5FF35&label=PROFILE+VIEWS" alt="Profile views"/>
-
-</div>
+```javascript
+const asvind = {
+  role:        "Creative Developer & Visual Technologist",
+  disciplines: ["Frontend Development", "3D Art & Procedural Nodes", "Motion Graphics", "Video Editing"],
+  coreStack:   ["React", "TypeScript", "Python (bpy)", "Blender 5.3", "After Effects", "Premiere Pro"],
+  workflows:   ["Geometry Nodes", "Audio-Reactive Renders", "UI/UX & WebGL", "Automation Scripts"],
+  currently:   "Building interactive 3D web experiences & mentoring junior 3D artists"
+};
