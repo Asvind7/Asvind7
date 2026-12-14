@@ -1,20 +1,28 @@
 <!-- ======================================================================= -->
-<!--  ASVIND V A — INTERACTIVE PORTFOLIO README (SINGLE-FILE EDITION)        -->
+<!--  ASVIND V A — CREATIVE PORTFOLIO README (100% CLEAN COPY-PASTE)         -->
 <!-- ======================================================================= -->
 
-<!-- (00) ANIMATED EDITORIAL HERO HEADER -->
 <div align="center">
-  <img src="data:image/svg+xml,%3Csvg width='1000' height='440' viewBox='0 0 1000 440' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cdefs%3E%3ClinearGradient id='bgGrad' x1='0' y1='0' x2='1000' y2='440' gradientUnits='userSpaceOnUse'%3E%3Cstop offset='0%25' stop-color='%230D1117'/%3E%3Cstop offset='60%25' stop-color='%2314181F'/%3E%3Cstop offset='100%25' stop-color='%231E242B'/%3E%3C/linearGradient%3E%3Cpattern id='grid' width='40' height='40' patternUnits='userSpaceOnUse'%3E%3Cpath d='M 40 0 L 0 0 0 40' fill='none' stroke='%23ffffff' stroke-opacity='0.04' stroke-width='1'/%3E%3C/pattern%3E%3Cstyle%3E.mono%7Bfont-family:Courier New,monospace;letter-spacing:2px;font-weight:700%7D.title%7Bfont-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;font-weight:900%7D.outline-text%7Bfont-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;font-weight:900;fill:transparent;stroke:%23FFFFFF;stroke-width:1.5px%7D.marquee-text%7Bfont-family:Courier New,monospace;font-weight:900;font-size:16px;fill:%230D1117;letter-spacing:1.5px%7D%40keyframes pulseSquare%7B0%25,100%25%7Bopacity:1;transform:scale(1)%7D50%25%7Bopacity:.3;transform:scale(.85)%7D%7D.blink-sq%7Banimation:pulseSquare 2s infinite ease-in-out;transform-origin:center%7D%40keyframes scrollTicker%7B0%25%7Btransform:translateX(0px)%7D100%25%7Btransform:translateX(-860px)%7D%7D.ticker-track%7Banimation:scrollTicker 14s linear infinite%7D%40keyframes roleFade1%7B0%25,22%25%7Bopacity:1;transform:translateY(0)%7D25%25,100%25%7Bopacity:0;transform:translateY(-10px)%7D%7D%40keyframes roleFade2%7B0%25,25%25%7Bopacity:0;transform:translateY(10px)%7D27%25,47%25%7Bopacity:1;transform:translateY(0)%7D50%25,100%25%7Bopacity:0;transform:translateY(-10px)%7D%7D%40keyframes roleFade3%7B0%25,50%25%7Bopacity:0;transform:translateY(10px)%7D52%25,72%25%7Bopacity:1;transform:translateY(0)%7D75%25,100%25%7Bopacity:0;transform:translateY(-10px)%7D%7D%40keyframes roleFade4%7B0%25,75%25%7Bopacity:0;transform:translateY(10px)%7D77%25,97%25%7Bopacity:1;transform:translateY(0)%7D100%25%7Bopacity:0;transform:translateY(-10px)%7D%7D.r1%7Banimation:roleFade1 10s infinite%7D.r2%7Banimation:roleFade2 10s infinite%7D.r3%7Banimation:roleFade3 10s infinite%7D.r4%7Banimation:roleFade4 10s infinite%7D%40keyframes floatCube%7B0%25,100%25%7Btransform:translateY(0px) rotate(0deg)%7D50%25%7Btransform:translateY(-12px) rotate(6deg)%7D%7D.wireframe-art%7Banimation:floatCube 6s ease-in-out infinite;transform-origin:790px 190px%7D%3C/style%3E%3C/defs%3E%3Crect width='1000' height='440' rx='16' fill='url(%23bgGrad)'/%3E%3Crect width='1000' height='440' rx='16' fill='url(%23grid)'/%3E%3Crect x='.5' y='.5' width='999' height='439' rx='15.5' stroke='%2330363D'/%3E%3Ctext x='45' y='42' fill='%238B949E' font-size='11' class='mono'%3E%40ASVIND7%3C/text%3E%3Ctext x='445' y='42' fill='%238B949E' font-size='11' class='mono'%3E(PORTFOLIO // 2026)%3C/text%3E%3Ctext x='795' y='42' fill='%238B949E' font-size='11' class='mono'%3EON GITHUB SINCE 2024%3C/text%3E%3Cg class='wireframe-art' opacity='.85'%3E%3Ccircle cx='790' cy='195' r='125' stroke='%23D9FF00' stroke-opacity='.18' stroke-width='1' stroke-dasharray='4 6'/%3E%3Ccircle cx='790' cy='195' r='85' stroke='%23FFFFFF' stroke-opacity='.12' stroke-width='1'/%3E%3Cpolygon points='790,115 860,155 860,235 790,275 720,235 720,155' fill='%23D9FF00' fill-opacity='.03' stroke='%23D9FF00' stroke-width='1.5'/%3E%3Cpolyline points='720,155 790,195 860,155' fill='none' stroke='%23D9FF00' stroke-width='1.5'/%3E%3Cline x1='790' y1='195' x2='790' y2='275' stroke='%23D9FF00' stroke-width='1.5'/%3E%3Cline x1='790' y1='195' x2='835' y2='195' stroke='%23FF4D4D' stroke-width='2'/%3E%3Cline x1='790' y1='195' x2='790' y2='150' stroke='%234DFF88' stroke-width='2'/%3E%3Cline x1='790' y1='195' x2='760' y2='220' stroke='%234DA6FF' stroke-width='2'/%3E%3Ctext x='735' y='305' fill='%238B949E' font-size='10' class='mono'%3E%5B CYCLES // OPTIX VIEWPORT %5D%3C/text%3E%3C/g%3E%3Crect x='45' y='96' width='12' height='12' fill='%23D9FF00' class='blink-sq'/%3E%3Ctext x='68' y='107' fill='%23D9FF00' font-size='14' class='mono'%3EHI, I'M%3C/text%3E%3Ctext x='43' y='182' fill='%23FFFFFF' font-size='76' letter-spacing='-2' class='title'%3EASVIND V A%3C/text%3E%3Ctext x='45' y='242' font-size='44' letter-spacing='1' class='outline-text'%3ECREATIVE DEVELOPER%3C/text%3E%3Cg font-size='22' class='mono' fill='%23D9FF00'%3E%3Ctext x='45' y='286' class='r1'%3E%26gt; 3D ARTIST %26amp; BLENDER TECHNICAL ARTIST%3C/text%3E%3Ctext x='45' y='286' class='r2'%3E%26gt; FRONTEND %26amp; WEBGL DEVELOPER%3C/text%3E%3Ctext x='45' y='286' class='r3'%3E%26gt; MOTION GRAPHICS DESIGNER%3C/text%3E%3Ctext x='45' y='286' class='r4'%3E%26gt; HIGH-RETENTION VIDEO EDITOR%3C/text%3E%3C/g%3E%3Ctext x='45' y='352' fill='%238B949E' font-size='11' class='mono'%3E(SCROLL)%3C/text%3E%3Ctext x='125' y='353' fill='%23D9FF00' font-size='14' class='mono'%3E%E2%86%93%3C/text%3E%3Ctext x='805' y='352' fill='%238B949E' font-size='10' class='mono'%3EKANYAKUMARI // IN%3C/text%3E%3Cg transform='translate(0, 382)'%3E%3Crect width='1000' height='58' fill='%23D9FF00'/%3E%3Cg class='ticker-track'%3E%3Ctext x='20' y='35' class='marquee-text'%3EBLENDER 3D %E2%9C%A6 REACT %26amp; TYPESCRIPT %E2%9C%A6 AFTER EFFECTS %E2%9C%A6 GEOMETRY NODES %E2%9C%A6 PREMIERE PRO %E2%9C%A6 THREE.JS %E2%9C%A6 PYTHON BPY %E2%9C%A6 BLENDER 3D %E2%9C%A6 REACT %26amp; TYPESCRIPT %E2%9C%A6 AFTER EFFECTS %E2%9C%A6 GEOMETRY NODES %E2%9C%A6 PREMIERE PRO %E2%9C%A6 THREE.JS %E2%9C%A6 PYTHON BPY %E2%9C%A6%3C/text%3E%3C/g%3E%3C/g%3E%3C/svg%3E" width="100%" alt="Asvind V A — Creative Developer, 3D Artist, Motion Designer & Video Editor" />
+  <img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:161B22&height=230&section=header&text=ASVIND%20V%20A&fontSize=68&fontColor=FFFFFF&fontAlignY=45&desc=CREATIVE%20DEVELOPER%20%E2%9C%A6%203D%20ARTIST%20%E2%9C%A6%20MOGRAPH%20%E2%9C%A6%20VIDEO%20EDITOR&descSize=16&descColor=D9FF00&descAlignY=74&animation=fadeIn](https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:161B22&height=230&section=header&text=ASVIND%20V%20A&fontSize=68&fontColor=FFFFFF&fontAlignY=45&desc=CREATIVE%20DEVELOPER%20%E2%9C%A6%203D%20ARTIST%20%E2%9C%A6%20MOGRAPH%20%E2%9C%A6%20VIDEO%20EDITOR&descSize=16&descColor=D9FF00&descAlignY=74&animation=fadeIn)" width="100%" alt="Asvind V A Header" />
+
+  <a href="[https://github.com/Asvind7](https://github.com/Asvind7)">
+    <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2600&pause=900&color=D9FF00&background=0D1117&center=true&vCenter=true&multiline=false&width=950&height=52&lines=%E2%9C%A6+3D+ARTIST+%26+BLENDER+TECHNICAL+ARTIST+(GEOMETRY+NODES);%E2%9C%A6+FRONTEND+%26+INTERACTIVE+WEBGL+DEVELOPER+(REACT+%2F+TS);%E2%9C%A6+MOTION+GRAPHICS+DESIGNER+(AFTER+EFFECTS+%2F+EXTENDSCRIPT);%E2%9C%A6+HIGH-RETENTION+VIDEO+EDITOR+(PREMIERE+PRO](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2600&pause=900&color=D9FF00&background=0D1117&center=true&vCenter=true&multiline=false&width=950&height=52&lines=%E2%9C%A6+3D+ARTIST+%26+BLENDER+TECHNICAL+ARTIST+(GEOMETRY+NODES);%E2%9C%A6+FRONTEND+%26+INTERACTIVE+WEBGL+DEVELOPER+(REACT+%2F+TS);%E2%9C%A6+MOTION+GRAPHICS+DESIGNER+(AFTER+EFFECTS+%2F+EXTENDSCRIPT);%E2%9C%A6+HIGH-RETENTION+VIDEO+EDITOR+(PREMIERE+PRO))" alt="Animated Roles" />
+  </a>
 </div>
 
-<!-- NAVIGATION BAR & STATUS BADGES -->
-<p align="left">
-  <a href="#01-about"><img src="https://img.shields.io/badge/01-ABOUT-0D1117?style=for-the-badge&labelColor=D9FF00" alt="About" /></a>
-  <a href="#02-selected-work"><img src="https://img.shields.io/badge/02-WORK-0D1117?style=for-the-badge&labelColor=D9FF00" alt="Work" /></a>
-  <a href="#03-toolbox"><img src="https://img.shields.io/badge/03-TOOLBOX-0D1117?style=for-the-badge&labelColor=D9FF00" alt="Toolbox" /></a>
-  <a href="#04-by-the-numbers"><img src="https://img.shields.io/badge/04-STATS-0D1117?style=for-the-badge&labelColor=D9FF00" alt="Stats" /></a>
-  <a href="#05-say-hi"><img src="https://img.shields.io/badge/05-CONTACT-0D1117?style=for-the-badge&labelColor=D9FF00" alt="Contact" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Asvind7&style=for-the-badge&color=0D1117&labelColor=D9FF00&label=VIEWS" alt="Profile Views" />
+<div align="center">
+  <img src="[https://img.shields.io/badge/BLENDER_5.3_%E2%9C%A6_REACT_%E2%9C%A6_TYPESCRIPT_%E2%9C%A6_AFTER_EFFECTS_%E2%9C%A6_GEOMETRY_NODES_%E2%9C%A6_PREMIERE_PRO_%E2%9C%A6_PYTHON_BPY-D9FF00?style=for-the-badge&logoColor=0D1117](https://img.shields.io/badge/BLENDER_5.3_%E2%9C%A6_REACT_%E2%9C%A6_TYPESCRIPT_%E2%9C%A6_AFTER_EFFECTS_%E2%9C%A6_GEOMETRY_NODES_%E2%9C%A6_PREMIERE_PRO_%E2%9C%A6_PYTHON_BPY-D9FF00?style=for-the-badge&logoColor=0D1117)" width="100%" alt="Tech Ticker" />
+</div>
+
+<br />
+
+<p align="center">
+  <a href="#01-about"><img src="[https://img.shields.io/badge/01-ABOUT-0D1117?style=for-the-badge&labelColor=D9FF00](https://img.shields.io/badge/01-ABOUT-0D1117?style=for-the-badge&labelColor=D9FF00)" alt="About" /></a>
+  <a href="#02-selected-work"><img src="[https://img.shields.io/badge/02-SELECTED_WORK-0D1117?style=for-the-badge&labelColor=D9FF00](https://img.shields.io/badge/02-SELECTED_WORK-0D1117?style=for-the-badge&labelColor=D9FF00)" alt="Selected Work" /></a>
+  <a href="#03-toolbox"><img src="[https://img.shields.io/badge/03-TOOLBOX-0D1117?style=for-the-badge&labelColor=D9FF00](https://img.shields.io/badge/03-TOOLBOX-0D1117?style=for-the-badge&labelColor=D9FF00)" alt="Toolbox" /></a>
+  <a href="#04-by-the-numbers"><img src="[https://img.shields.io/badge/04-BY_THE_NUMBERS-0D1117?style=for-the-badge&labelColor=D9FF00](https://img.shields.io/badge/04-BY_THE_NUMBERS-0D1117?style=for-the-badge&labelColor=D9FF00)" alt="By the numbers" /></a>
+  <a href="#05-say-hi"><img src="[https://img.shields.io/badge/05-SAY_HI-0D1117?style=for-the-badge&labelColor=D9FF00](https://img.shields.io/badge/05-SAY_HI-0D1117?style=for-the-badge&labelColor=D9FF00)" alt="Say hi" /></a>
+  <img src="[https://komarev.com/ghpvc/?username=Asvind7&style=for-the-badge&color=0D1117&labelColor=D9FF00&label=VIEWS](https://komarev.com/ghpvc/?username=Asvind7&style=for-the-badge&color=0D1117&labelColor=D9FF00&label=VIEWS)" alt="Profile Views" />
 </p>
 
 ---
@@ -23,11 +31,136 @@
 
 I am an **Information Technology undergraduate** at St. Joseph College of Engineering and a multidisciplinary **Creative Developer, 3D Artist, Motion Designer, and Video Editor**. I bridge interactive frontend engineering with procedural 3D graphics and high-retention visual storytelling—building everything from React web experiences and custom Python (`bpy`) / ExtendScript automation tools to audio-reactive Blender simulations and beat-synced edits.
 
-```javascript
+<pre>
 const asvind = {
-  role:        "Creative Developer & Visual Technologist",
+  handle:      "@Asvind7",
   disciplines: ["Frontend Development", "3D Art & Procedural Nodes", "Motion Graphics", "Video Editing"],
   coreStack:   ["React", "TypeScript", "Python (bpy)", "Blender 5.3", "After Effects", "Premiere Pro"],
   workflows:   ["Geometry Nodes", "Audio-Reactive Renders", "UI/UX & WebGL", "Automation Scripts"],
   currently:   "Building interactive 3D web experiences & mentoring junior 3D artists"
 };
+</pre>
+
+<table>
+<tr>
+<td width="25%" align="center">
+<b><code>[ 01 // WEB ]</code></b><br/>
+<h4>Frontend Dev</h4>
+<sub>Responsive React &amp; TypeScript apps, interactive UI systems, and WebGL scenes.</sub>
+</td>
+<td width="25%" align="center">
+<b><code>[ 02 // 3D ]</code></b><br/>
+<h4>3D Art &amp; Nodes</h4>
+<sub>Procedural Geometry Nodes, Shader setups, Cycles LookDev, and <code>bpy</code> tools.</sub>
+</td>
+<td width="25%" align="center">
+<b><code>[ 03 // VFX ]</code></b><br/>
+<h4>Motion Graphics</h4>
+<sub>Kinetic typography, UI motion prototypes, and ExtendScript (<code>.jsx</code>) automation.</sub>
+</td>
+<td width="25%" align="center">
+<b><code>[ 04 // CUT ]</code></b><br/>
+<h4>Video Editing</h4>
+<sub>High-retention pacing, beat-synced reels, sound design, and color grading.</sub>
+</td>
+</tr>
+</table>
+
+---
+
+## `(02)` Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><code>01</code> <a href="[https://github.com/Asvind7/portfolio-3d](https://github.com/Asvind7/portfolio-3d)">portfolio-3d</a></h3>
+<p>Interactive 3D developer portfolio blending real-time WebGL scenes, smooth scroll choreography, and responsive UI.</p>
+<img src="[https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E)" alt="JavaScript" />
+<img src="[https://img.shields.io/badge/Three.js_/_3D-0D1117?style=flat-square&logo=threedotjs&logoColor=FFFFFF](https://img.shields.io/badge/Three.js_/_3D-0D1117?style=flat-square&logo=threedotjs&logoColor=FFFFFF)" alt="Three.js" />
+</td>
+<td width="50%" valign="top">
+<h3><code>02</code> <a href="[https://github.com/Asvind7/nexgen](https://github.com/Asvind7/nexgen)">nexgen</a></h3>
+<p>College final year project showcasing adaptive and gamified learning pathways for programming languages.</p>
+<img src="[https://img.shields.io/badge/React_/_JS-0D1117?style=flat-square&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React_/_JS-0D1117?style=flat-square&logo=react&logoColor=61DAFB)" alt="React" />
+<img src="[https://img.shields.io/badge/Gamified_UX-0D1117?style=flat-square&logoColor=D9FF00](https://img.shields.io/badge/Gamified_UX-0D1117?style=flat-square&logoColor=D9FF00)" alt="Gamified UX" />
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><code>03</code> <a href="[https://github.com/Asvind7](https://github.com/Asvind7)">procedural-3d-and-mograph</a></h3>
+<p>Audio-reactive 3D automotive renders, Geometry Nodes simulations, custom Blender <code>bpy</code> teaching add-ons, and After Effects typography scripts.</p>
+<img src="[https://img.shields.io/badge/Blender_5.3-0D1117?style=flat-square&logo=blender&logoColor=F5792A](https://img.shields.io/badge/Blender_5.3-0D1117?style=flat-square&logo=blender&logoColor=F5792A)" alt="Blender" />
+<img src="[https://img.shields.io/badge/Python_bpy-0D1117?style=flat-square&logo=python&logoColor=3776AB](https://img.shields.io/badge/Python_bpy-0D1117?style=flat-square&logo=python&logoColor=3776AB)" alt="Python" />
+<img src="[https://img.shields.io/badge/After_Effects-0D1117?style=flat-square&logo=adobeaftereffects&logoColor=9999FF](https://img.shields.io/badge/After_Effects-0D1117?style=flat-square&logo=adobeaftereffects&logoColor=9999FF)" alt="After Effects" />
+</td>
+<td width="50%" valign="top">
+<h3><code>04</code> <a href="[https://github.com/Asvind7/chat-bot](https://github.com/Asvind7/chat-bot)">chat-bot</a> &amp; <a href="[https://github.com/Asvind7/notes-app](https://github.com/Asvind7/notes-app)">notes-app</a></h3>
+<p>Conversational Python assistant and minimalist web-based productivity workspace engineered for speed and clean typography.</p>
+<img src="[https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB)" alt="Python" />
+<img src="[https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E)" alt="JavaScript" />
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>⚡ Click to Expand: Creative &amp; Post-Production Pipeline Breakdown</b></summary>
+<br/>
+<ul>
+<li><b>3D Art &amp; LookDev:</b> Procedural modeling with Geometry Nodes, Shader Nodes, Cycles + OptiX denoising, and beat-synced camera rigs.</li>
+<li><b>Motion Graphics:</b> Kinetic typography, UI motion prototypes, and automated layer rigging using ExtendScript (<code>.jsx</code>) in After Effects.</li>
+<li><b>Video Editing:</b> High-retention pacing, sound design, speed-ramping, and subtle color grading in Premiere Pro &amp; After Effects.</li>
+</ul>
+</details>
+
+---
+
+## `(03)` Toolbox
+
+<div align="center">
+
+#### `FRONTEND & CODE`
+<p>
+  <img src="[https://skillicons.dev/icons?i=js,ts,react,html,css,tailwind,python,nodejs,git,vscode&theme=dark](https://skillicons.dev/icons?i=js,ts,react,html,css,tailwind,python,nodejs,git,vscode&theme=dark)" alt="Frontend and Code Stack" />
+</p>
+
+#### `3D ART, MOTION GRAPHICS & VIDEO EDITING`
+<p>
+  <img src="[https://skillicons.dev/icons?i=blender,ae,pr,ps,ai,figma&theme=dark](https://skillicons.dev/icons?i=blender,ae,pr,ps,ai,figma&theme=dark)" alt="3D, Motion Graphics and Video Stack" />
+</p>
+
+</div>
+
+---
+
+## `(04)` By the numbers
+
+<div align="center">
+  <img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Asvind7&show_icons=true&bg_color=0D1117&border_color=30363D&title_color=D9FF00&icon_color=D9FF00&text_color=C9D1D9&hide_border=false](https://github-readme-stats.vercel.app/api?username=Asvind7&show_icons=true&bg_color=0D1117&border_color=30363D&title_color=D9FF00&icon_color=D9FF00&text_color=C9D1D9&hide_border=false)" alt="GitHub Stats" />
+  <img width="49%" src="[https://streak-stats.demolab.com?user=Asvind7&background=0D1117&border_color=30363D&ring=D9FF00&fire=D9FF00&currStreakLabel=D9FF00&sideNums=FFFFFF&currStreakNum=FFFFFF&sideLabels=8B949E&dates=8B949E](https://streak-stats.demolab.com?user=Asvind7&background=0D1117&border_color=30363D&ring=D9FF00&fire=D9FF00&currStreakLabel=D9FF00&sideNums=FFFFFF&currStreakNum=FFFFFF&sideLabels=8B949E&dates=8B949E)" alt="GitHub Streak" />
+</div>
+
+<br />
+
+<div align="center">
+  <img width="98%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Asvind7&bg_color=0D1117&color=8B949E&line=D9FF00&point=FFFFFF&area=true&area_color=D9FF00&border_color=30363D&hide_border=false](https://github-readme-activity-graph.vercel.app/graph?username=Asvind7&bg_color=0D1117&color=8B949E&line=D9FF00&point=FFFFFF&area=true&area_color=D9FF00&border_color=30363D&hide_border=false)" alt="Contribution Activity Graph" />
+</div>
+
+---
+
+## `(05)` Say hi
+
+<p align="center">
+  <a href="[https://github.com/Asvind7](https://github.com/Asvind7)">
+    <img src="[https://img.shields.io/badge/GITHUB-FOLLOW_%40ASVIND7-0D1117?style=for-the-badge&logo=github&logoColor=D9FF00](https://img.shields.io/badge/GITHUB-FOLLOW_%40ASVIND7-0D1117?style=for-the-badge&logo=github&logoColor=D9FF00)" alt="Follow on GitHub" />
+  </a>
+  <a href="[https://www.instagram.com/](https://www.instagram.com/)">
+    <img src="[https://img.shields.io/badge/INSTAGRAM-3D_%26_MOGRAPH_REELS-0D1117?style=for-the-badge&logo=instagram&logoColor=D9FF00](https://img.shields.io/badge/INSTAGRAM-3D_%26_MOGRAPH_REELS-0D1117?style=for-the-badge&logo=instagram&logoColor=D9FF00)" alt="Instagram" />
+  </a>
+  <a href="[https://www.linkedin.com/](https://www.linkedin.com/)">
+    <img src="[https://img.shields.io/badge/LINKEDIN-CONNECT-0D1117?style=for-the-badge&logo=linkedin&logoColor=D9FF00](https://img.shields.io/badge/LINKEDIN-CONNECT-0D1117?style=for-the-badge&logo=linkedin&logoColor=D9FF00)" alt="LinkedIn" />
+  </a>
+</p>
+
+<div align="center">
+  <img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:161B22&height=80&section=footer&text=ASVIND%20V%20A%20%E2%80%94%20CREATIVE%20DEVELOPER%20%26%203D%20ARTIST&fontSize=14&fontColor=D9FF00&fontAlignY=55](https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:161B22&height=80&section=footer&text=ASVIND%20V%20A%20%E2%80%94%20CREATIVE%20DEVELOPER%20%26%203D%20ARTIST&fontSize=14&fontColor=D9FF00&fontAlignY=55)" width="100%" alt="Footer" />
+</div>
