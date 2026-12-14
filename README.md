@@ -1,100 +1,123 @@
-# Hey, I'm Asvind 👋
+<!--
+  ASVIND7 — CREATIVE TECHNOLOGIST
+  GitHub Profile README
+  Add your portrait at: assets/asvind-profile.png
+-->
 
-### Creative Technologist | 3D Artist | Motion Designer | Video Editor | Frontend Developer
+<div align="center">
 
-I create digital experiences by combining **art, design, animation and technology**.
+<table border="0" width="100%">
+<tr>
+<td width="58%" valign="middle">
 
-From crafting 3D environments and cinematic visuals to building interactive web experiences, I enjoy exploring the intersection of creativity and code.
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=14&duration=2500&pause=1000&color=D5FF35&width=350&lines=HELLO%2C+I'M+ASVIND.;CREATIVE+TECHNOLOGIST.;DESIGN+MEETS+TECHNOLOGY." alt="Introduction" />
 
-[Portfolio](https://asvind-portfolio-3d-sand.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/asvind-v-a-130076377/) · [Instagram](https://www.instagram.com/asvind.visuals/)
+# ASVIND V.A.
 
----
+### CREATIVE TECHNOLOGIST
 
-### ✦ What I Do
+**3D ARTIST · MOTION DESIGNER · VIDEO EDITOR · FRONTEND DEVELOPER**
 
-| Field | Focus |
+I build visual experiences by combining creativity, design and technology.
+
+<br/>
+
+<a href="https://asvind-portfolio-3d-sand.vercel.app/">PORTFOLIO ↗</a> ·
+<a href="https://github.com/Asvind7">GITHUB ↗</a>
+
+</td>
+<td width="42%" align="center" valign="middle">
+
+<img src="./assets/asvind-profile.png" width="100%" alt="Asvind V.A. Profile Portrait"/>
+
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=D5FF35&height=38&section=header&text=✦%20BLENDER%20✦%20MOTION%20DESIGN%20✦%20VIDEO%20✦%20REACT%20✦%20THREE.JS%20✦&fontSize=15&fontColor=101312&animation=twinkling" width="100%" alt="Skills ticker"/>
+
+</div>
+
+## (01) About
+
+I'm a multidisciplinary creative working across **3D, motion graphics, video production and frontend development**.
+
+I enjoy experimenting with different tools and technologies to transform ideas into engaging visual experiences — from 3D animations and cinematic visuals to interactive websites.
+
+Currently exploring creative development, AI-powered workflows and building digital products.
+
+## (02) Selected Work
+
+| Project | Description |
 |---|---|
-| 🎨 3D Art & Animation | Modeling, product visualization, environments, animation |
-| ✨ Motion Graphics | Motion design, typography, visual effects, compositing |
-| 🎬 Video Editing | Cinematic editing, visual storytelling, post-production |
-| 💻 Frontend Development | Interactive websites, creative web experiences, 3D web |
-| 🤖 AI & Creative Technology | AI-assisted workflows, creative automation, experimentation |
-| 🖌️ Graphic Design | Visual identity, posters, digital graphics |
+| **3D Art & Animation** | Cinematic scenes, environments, product visualization and animation. |
+| **Motion Graphics** | Visual storytelling, typography, compositing and motion design. |
+| **Video Production** | Editing, post-production and cinematic content. |
+| **Creative Development** | Interactive websites, 3D web experiences and animations. |
+| **Ferron** | My creative technology and digital products venture. |
 
-### ⚡ Skills & Technologies
+[Explore my portfolio →](https://asvind-portfolio-3d-sand.vercel.app/)
 
-**3D & Animation**
+## (03) Creative Toolkit
 
-![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
-![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-181717?style=flat-square&logo=unrealengine&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-black?style=flat-square&logo=threedotjs&logoColor=white)
+**01 — 3D & Real-time**
 
-**Motion Graphics & Video**
+<img src="https://skillicons.dev/icons?i=blender,unreal,threejs" alt="3D tools"/>
 
-![After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=flat-square&logo=adobeaftereffects&logoColor=white)
-![Premiere Pro](https://img.shields.io/badge/Premiere_Pro-9999FF?style=flat-square&logo=adobepremierepro&logoColor=white)
-![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-233A51?style=flat-square&logo=davinciresolve&logoColor=white)
+Blender · Unreal Engine · Three.js
 
-**Frontend Development**
+**02 — Motion & Video**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black)
+<img src="https://skillicons.dev/icons?i=ae,pr" alt="Motion and video tools"/>
 
-**Design & Other Tools**
+After Effects · Premiere Pro · DaVinci Resolve
 
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+**03 — Frontend Development**
 
-### 🚀 Featured Projects
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,gsap" alt="Frontend tools"/>
 
-A few things I'm building and exploring:
+HTML · CSS · JavaScript · TypeScript · React · Next.js · Tailwind CSS · GSAP
 
-- **Ferron** — A creative technology and digital products brand.
-- **Interactive 3D Websites** — Combining Three.js, React and GSAP.
-- **3D Art & Animation** — Cinematic environments, product visuals and storytelling.
-- **Creative Tools** — Exploring automation and AI-powered creative workflows.
+**04 — Design & Development Tools**
 
-Explore my repositories to see more of my work.
+<img src="https://skillicons.dev/icons?i=ps,figma,git,github,vscode,python" alt="Other tools"/>
 
-### 📊 GitHub Statistics
+Photoshop · Figma · Git · GitHub · VS Code · Python
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Asvind7&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Asvind7&layout=compact&theme=transparent&hide_border=true" height="160" />
-</p>
+## (04) Currently Exploring
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Asvind7&theme=transparent&hide_border=true" width="70%" />
-</p>
-
-### 🌱 Currently Exploring
-
-- Advanced 3D workflows in Blender and Unreal Engine.
-- Creative development with React, Three.js and GSAP.
+- Advanced Blender workflows and Unreal Engine.
+- Interactive 3D experiences using React and Three.js.
 - Better motion design and visual storytelling.
 - AI-powered creative tools and automation.
+- Building Ferron and independent digital products.
 
-### 🤝 Let's Connect
+## (05) GitHub Activity
 
-I'm always interested in creative collaborations, interesting projects and opportunities to build something different.
+<div align="center">
 
-- Portfolio: https://asvind-portfolio-3d-sand.vercel.app/
-- LinkedIn: https://www.linkedin.com/in/asvind-v-a-130076377/
-- Instagram: https://www.instagram.com/asvind.visuals/
+<img src="https://github-readme-stats.vercel.app/api?username=Asvind7&show_icons=true&theme=transparent&hide_border=true&title_color=D5FF35&icon_color=D5FF35&text_color=AAAAAA" width="48%"/>
 
----
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Asvind7&layout=compact&theme=transparent&hide_border=true&title_color=D5FF35&text_color=AAAAAA" width="48%"/>
 
-<p align="center">
-  <i>"Creativity meets technology. That's where I love to build."</i>
-</p>
+<img src="https://streak-stats.demolab.com?user=Asvind7&theme=transparent&hide_border=true&ring=D5FF35&fire=D5FF35&currStreakLabel=D5FF35" width="75%"/>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Asvind7&style=flat-square&color=blue" alt="Profile views" />
-</p>
+</div>
+
+## (06) Let's Connect
+
+Interested in creative collaborations, interesting projects and opportunities.
+
+<div align="center">
+
+<a href="https://www.instagram.com/asvind.visuals/">INSTAGRAM</a> ·
+<a href="https://www.linkedin.com/in/asvind-v-a-130076377/">LINKEDIN</a> ·
+<a href="https://asvind-portfolio-3d-sand.vercel.app/">PORTFOLIO</a>
+
+<br/><br/>
+
+**CREATIVITY MEETS TECHNOLOGY.**
+
+<img src="https://komarev.com/ghpvc/?username=Asvind7&style=flat-square&color=D5FF35&label=PROFILE+VIEWS" alt="Profile views"/>
+
+</div>
